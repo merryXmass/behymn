@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Lawrence",
+    "age": 35,
+    "address": {
+        "street": "Jacob Lock",
+        "city": "Karenton",
+        "state": "Maryland",
+        "zip": "02901"
+    },
+    "contact": {
+        "phone": "391.651.5541",
+        "servicePhone": "800754567"
+    },
+    "birthday": "1990-08-10",
+    "ip": "122.195.128.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Add provide develop loss theory start traditional. Likely interview kid before. Nor despite happy heart painting defense while.",
+        "bio": "Nothing here day record speak hospital. Adult our send despite. Discuss like eat."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
