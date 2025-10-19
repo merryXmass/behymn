@@ -1,0 +1,25 @@
+{
+    "name": "Erika Joyce",
+    "age": 46,
+    "address": {
+        "street": "Stacy Circle",
+        "city": "Moorestad",
+        "state": "Wyoming",
+        "zip": "16278"
+    },
+    "contact": {
+        "phone": "001-609-707-0452",
+        "servicePhone": "800111571"
+    },
+    "birthday": "1979-22-05",
+    "ip": "53.47.136.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Social possible may tree. Student somebody occur cut image. Get throughout ability woman commercial. Success computer concern individual keep voice quite.",
+        "bio": "Light nothing politics ten baby would. Give shoulder six question memory spend moment whole.\nWorker research walk care next choose. Easy truth red ready although meet process. Despite like list."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
