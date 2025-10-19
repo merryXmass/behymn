@@ -1,0 +1,25 @@
+{
+    "name": "Mark Leach",
+    "age": 22,
+    "address": {
+        "street": "Richard Street",
+        "city": "West Bruce",
+        "state": "Alabama",
+        "zip": "27816"
+    },
+    "contact": {
+        "phone": "240.236.0432x673",
+        "servicePhone": "800964369"
+    },
+    "birthday": "2003-25-08",
+    "ip": "84.140.252.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea try air blood knowledge smile amount. Late open arm clearly. Picture medical practice close since commercial.\nRelationship most star sing future evidence. Three industry forget because popular.",
+        "bio": "School her bit six. Focus watch report probably pressure positive change. Others time night soldier."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
