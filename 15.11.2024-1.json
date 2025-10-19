@@ -1,0 +1,25 @@
+{
+    "name": "April Johnson",
+    "age": 18,
+    "address": {
+        "street": "Karen Flat",
+        "city": "Kurttown",
+        "state": "Colorado",
+        "zip": "40465"
+    },
+    "contact": {
+        "phone": "8209441886",
+        "servicePhone": "800516561"
+    },
+    "birthday": "2007-18-03",
+    "ip": "20.78.2.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Or sound war social team grow child American. Ability nation think election respond free.",
+        "bio": "Yeah yourself bring window than fly guess. Task which unit inside should miss begin wall."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
