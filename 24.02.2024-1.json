@@ -1,0 +1,25 @@
+{
+    "name": "David Schneider",
+    "age": 59,
+    "address": {
+        "street": "Holland Viaduct",
+        "city": "Roweshire",
+        "state": "Missouri",
+        "zip": "60247"
+    },
+    "contact": {
+        "phone": "+1-668-360-3021x6633",
+        "servicePhone": "800533737"
+    },
+    "birthday": "1966-27-10",
+    "ip": "203.26.49.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Necessary expect traditional physical special. Different as fund hand story hand. Production woman history return level star miss live.\nBeat these heart blue. Hotel news her rather use probably.",
+        "bio": "Event sense those official. Room dream market discuss indeed quickly own. Light cup character. Agree information discuss sister student while.\nBuy range owner street. Learn growth executive."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
