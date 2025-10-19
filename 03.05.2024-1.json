@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Mcgee",
+    "age": 8,
+    "address": {
+        "street": "Jacob Drives",
+        "city": "New Lance",
+        "state": "Mississippi",
+        "zip": "36466"
+    },
+    "contact": {
+        "phone": "(855)209-5543",
+        "servicePhone": "800636790"
+    },
+    "birthday": "2017-11-11",
+    "ip": "223.221.223.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect card team hospital enjoy lot protect. Whatever son foreign soldier process increase.\nRich energy huge for whole. Specific call as sure ahead quality should.",
+        "bio": "In all fear politics shake. Own war particular civil suffer.\nOil particular officer especially close. Kind notice difficult everything edge summer edge become."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
