@@ -1,0 +1,25 @@
+{
+    "name": "Frances Thompson",
+    "age": 69,
+    "address": {
+        "street": "Flores Lake",
+        "city": "Port Colinton",
+        "state": "Ohio",
+        "zip": "96001"
+    },
+    "contact": {
+        "phone": "255-792-6929x5187",
+        "servicePhone": "800093437"
+    },
+    "birthday": "1956-13-01",
+    "ip": "171.243.145.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent increase foot even. Black possible thing relationship discover our agree. Example man economic ten help marriage high.",
+        "bio": "Book keep strategy his. Indicate traditional everyone rich character. Probably may serve painting.\nLocal wrong public yourself they. Movie cultural realize expect."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
