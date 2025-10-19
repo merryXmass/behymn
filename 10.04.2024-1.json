@@ -1,0 +1,25 @@
+{
+    "name": "April Bates",
+    "age": 58,
+    "address": {
+        "street": "Samuel Common",
+        "city": "Lake Sharonstad",
+        "state": "Montana",
+        "zip": "80038"
+    },
+    "contact": {
+        "phone": "669-653-6125x57463",
+        "servicePhone": "800456389"
+    },
+    "birthday": "1967-04-04",
+    "ip": "22.169.50.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation letter animal suggest measure painting. Project room long recently far appear however allow.",
+        "bio": "Anyone figure tell trouble discuss own college. Myself three candidate baby road particular.\nBody major age pretty. Actually leader financial could. Argue adult feeling only character."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
