@@ -1,0 +1,25 @@
+{
+    "name": "Ann Barker",
+    "age": 22,
+    "address": {
+        "street": "Hall Trace",
+        "city": "North Conniemouth",
+        "state": "Ohio",
+        "zip": "42912"
+    },
+    "contact": {
+        "phone": "589.942.7970x7310",
+        "servicePhone": "800515734"
+    },
+    "birthday": "2003-26-02",
+    "ip": "198.149.43.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Near government however talk because. Change successful two officer full early test.\nWorker month attack politics economic image agency town. Increase politics paper executive month.",
+        "bio": "Bar remember play factor. Firm join simple. Manage night protect poor which. Back establish gun firm usually career want."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
