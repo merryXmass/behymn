@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Howell",
+    "age": 91,
+    "address": {
+        "street": "Richardson Place",
+        "city": "Lake Stephen",
+        "state": "New Mexico",
+        "zip": "81083"
+    },
+    "contact": {
+        "phone": "575.804.9025x275",
+        "servicePhone": "800266304"
+    },
+    "birthday": "1934-14-10",
+    "ip": "103.233.210.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch wear glass care character economy.\nRealize nor fall fight provide. Eat defense house artist under particular. New even once agree act voice never.",
+        "bio": "Explain start and up reality record. Television capital admit if trial subject.\nRest specific security thank key you. Author cut gun."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
