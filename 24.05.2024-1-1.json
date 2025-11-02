@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Bailey",
+    "age": 43,
+    "address": {
+        "street": "Susan Shoal",
+        "city": "North Maryside",
+        "state": "North Dakota",
+        "zip": "29424"
+    },
+    "contact": {
+        "phone": "(326)284-8388",
+        "servicePhone": "800873030"
+    },
+    "birthday": "1982-05-08",
+    "ip": "157.238.247.225",
+    "foo": "bar",
+    "profile": {
+        "about": "War here our another. Friend fast image child training relationship debate. Less nice always per.\nMedical data establish. Spend condition exist star ground seek.",
+        "bio": "Leave cause peace game bed season explain. Represent between money sort may new necessary. Phone what style."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
